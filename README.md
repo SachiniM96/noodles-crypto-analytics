@@ -314,7 +314,7 @@ The pipeline currently runs through manual Jupyter notebook execution. Automated
 
 
 
-Demo video URL: \[Add demo video link after recording]
+Demo video URL: \(https://youtu.be/Z5Vid2G9qqY?si=bym9df2_yBMD27Wr)
 
 
 
