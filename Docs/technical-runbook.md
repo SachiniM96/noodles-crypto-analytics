@@ -1,8 +1,8 @@
-\# Technical Runbook: Noodles Crypto Analytics
+# Technical Runbook: Noodles Crypto Analytics
 
 
 
-\## System Overview
+## System Overview
 
 
 
@@ -12,23 +12,23 @@ with Power BI dashboards for executive reporting (connect via ODBC or MySQL conn
 
 
 
-\## Daily Operations
+## Daily Operations
 
 
 
-\### 1. Manual ETL Execution
+### 1. Manual ETL Execution
 
 
 
 ```bash
 
-\# Activate Python environment
+# Activate Python environment
 
 source venv/bin/activate  # or venv\\Scripts\\activate on Windows
 
 
 
-\# Run complete pipeline (after Tasks 5–6)
+# Run complete pipeline (after Tasks 5–6)
 
 cd scripts
 
@@ -40,13 +40,13 @@ Re-run Task 6 notebook (`06\_powerbi\_prep.ipynb`) if refreshing data
 
 
 
-\### 2. Automated Execution (Cron/Task Scheduler)
+### 2. Automated Execution (Cron/Task Scheduler)
 
 Linux/Mac (cron):
 
 
 
-\# Run daily at 6 AM
+# Run daily at 6 AM
 
 0 6 \* \* \* cd /path/to/noodles-analytics \&\& jupyter nbconvert --execute 06\_powerbi\_prep.ipynb
 
@@ -54,7 +54,7 @@ Linux/Mac (cron):
 
 
 
-\### Windows (Task Scheduler):
+### Windows (Task Scheduler):
 
 
 
@@ -76,7 +76,7 @@ Start in: C:\\path\\to\\noodles-analytics\\scripts\\
 
 
 
-\### 3. Power BI Refresh
+### 3. Power BI Refresh
 
 
 
@@ -104,23 +104,23 @@ Troubleshoot gateway if failures occur
 
 
 
-\### Monitoring \& Validation
+### Monitoring \& Validation
 
 Check ETL Logs
 
-\# View latest log
+# View latest log
 
 tail -n 50 logs/etl\_$(date +%Y%m%d)\*.log
 
 
 
-\# Check for errors
+# Check for errors
 
 grep -i error logs/etl\_\*.log
 
 Validate Data Quality
 
-\# Run validation script
+# Run validation script
 
 Re-run validation cells in `06\_powerbi\_prep.ipynb` (Cell 7 + QA cells)
 
@@ -138,23 +138,23 @@ Expected output:
 
 
 
-\### Monitoring \& Validation
+### Monitoring \& Validation
 
 Check ETL Logs
 
-\# View latest log
+# View latest log
 
 tail -n 50 logs/etl\_$(date +%Y%m%d)\*.log
 
 
 
-\# Check for errors
+# Check for errors
 
 grep -i error logs/etl\_\*.log
 
 Validate Data Quality
 
-\# Run validation script
+# Run validation script
 
 Re-run validation cells in `06\_powerbi\_prep.ipynb` (Cell 7 + QA cells)
 
@@ -172,7 +172,7 @@ Expected output:
 
 
 
-\### Check Power BI Service
+### Check Power BI Service
 
 Visit: https://app.powerbi.com
 
@@ -280,7 +280,7 @@ Jupyter Notebooks	notebooks/
 
 
 
-\### Database Information
+### Database Information
 
 Server: localhost (or your server name)
 
@@ -294,7 +294,7 @@ Authentication: MySQL user from .env (e.g. root)
 
 
 
-\###Key Contacts
+###Key Contacts
 
 Data Engineer: \[Your Name]
 
@@ -309,8 +309,7 @@ Database Backup
 
 
 
-
-\### BACKUP DATABASE NoodlesDW
+### BACKUP DATABASE NoodlesDW
 
 TO DISK = 'C:\\Backups\\NoodlesDW\_Full.bak'
 
