@@ -1,8 +1,8 @@
-\# User Guide: Noodles Crypto Dashboards
+  # User Guide: Noodles Crypto Dashboards
 
 
 
-\## Overview
+  ## Overview
 
 
 
@@ -12,15 +12,15 @@ dashboards for market insights and decision-making.
 
 
 
-\## Accessing Dashboards
+  ## Accessing Dashboards
 
 
 
-\*\*Option 1: Power BI Service (Recommended)\*\*
+  *\*Option 1: Power BI Service (Recommended)\*\*
 
 
 
-1\. Visit: https://app.powerbi.com
+1\. Visit: https: /app.powerbi.com
 
 2\. Sign in with your organizational account
 
@@ -30,7 +30,7 @@ dashboards for market insights and decision-making.
 
 
 
-\*\*Option 2: Power BI Desktop\*\*
+  *\*Option 2: Power BI Desktop\*\*
 
 
 
@@ -42,117 +42,117 @@ dashboards for market insights and decision-making.
 
 
 
-\## Available Dashboards
+  ## Available Dashboards
 
 
 
-\### 1. Executive Dashboard
+  ### 1. Executive Dashboard
 
 
 
-\*\*Purpose\*\*: High-level market overview for executives
+  *\*Purpose\*\*: High-level market overview for executives
 
 
 
-\*\*Key Metrics\*\*:
+ *\*Key Metrics\*\*:
 
 
 
-\- Total Market Capitalization
+ - Total Market Capitalization
 
-\- Average Price Across Currencies
+ - Average Price Across Currencies
 
-\- Trading Volume (24h)
+ - Trading Volume (24h)
 
-\- Number of Active Currencies
+ - Number of Active Currencies
 
 
 
-\*\*How to Use\*\*:
+ *\*How to Use\*\*:
 
 
 
-\- Use date slicer (top-right) to select time period
+ - Use date slicer (top-right) to select time period
 
-\- Click any visual to filter others (cross-filtering)
+ - Click any visual to filter others (cross-filtering)
 
-\- Hover over data points for detailed tooltips
+ - Hover over data points for detailed tooltips
 
 
 
-\### 2. Top Performers Report
+ ### 2. Top Performers Report
 
 
 
-\*\*Purpose\*\*: Identify market winners and losers
+ *\*Purpose\*\*: Identify market winners and losers
 
 
 
-\*\*Features\*\*:
+ *\*Features\*\*:
 
 
 
-\- Top Gainers table (sorted by % change)
+ - Top Gainers table (sorted by % change)
 
-\- Top Losers table
+ - Top Losers table
 
-\- Volume leaders
+ - Volume leaders
 
-\- Price trend indicators
+ - Price trend indicators
 
 
 
-\*\*How to Use\*\*:
+ *\*How to Use\*\*:
 
 
 
-\- Adjust "Top N" parameter (default: 10)
+ - Adjust "Top N" parameter (default: 10)
 
-\- Right-click any currency for drill-through details
+ - Right-click any currency for drill-through details
 
-\- Export data using "..." menu
+ - Export data using "..." menu
 
 
 
-\### 3. Currency Deep Dive
+ ### 3. Currency Deep Dive
 
 
 
-\*\*Purpose\*\*: Detailed analysis of individual currencies
+ *\*Purpose\*\*: Detailed analysis of individual currencies
 
 
 
-\*\*Features\*\*:
+ *\*Features\*\*:
 
 
 
-\- Price trends with moving averages
+ - Price trends with moving averages
 
-\- Volume analysis
+ - Volume analysis
 
-\- Social engagement metrics
+ - Social engagement metrics
 
-\- Historical comparisons
+ - Historical comparisons
 
 
 
-\*\*How to Use\*\*:
+ *\*How to Use\*\*:
 
 
 
-\- Access via drill-through from other reports
+ - Access via drill-through from other reports
 
-\- Or use currency selector dropdown
+ - Or use currency selector dropdown
 
-\- Compare multiple currencies using Ctrl+Click
+ - Compare multiple currencies using Ctrl+Click
 
 
 
-\## Common Tasks
+ ## Common Tasks
 
 
 
-\### Filter by Date Range
+ ### Filter by Date Range
 
 
 
@@ -166,7 +166,7 @@ dashboards for market insights and decision-making.
 
 
 
-\### Export Data
+ ### Export Data
 
 
 
@@ -180,7 +180,7 @@ dashboards for market insights and decision-making.
 
 
 
-\### Print/Export Report
+ ### Print/Export Report
 
 
 
@@ -194,7 +194,7 @@ dashboards for market insights and decision-making.
 
 
 
-\### Share with Colleagues
+ ### Share with Colleagues
 
 
 
@@ -208,7 +208,7 @@ dashboards for market insights and decision-making.
 
 
 
-\## Understanding Key Metrics
+ ## Understanding Key Metrics
 
 
 
@@ -228,7 +228,7 @@ dashboards for market insights and decision-making.
 
 
 
-\## Tips \& Best Practices
+ ## Tips \& Best Practices
 
 
 
@@ -236,13 +236,13 @@ dashboards for market insights and decision-making.
 
 
 
-\- Refresh data before important meetings
+ - Refresh data before important meetings
 
-\- Use filters to focus on relevant data
+ - Use filters to focus on relevant data
 
-\- Export data for offline analysis
+ - Export data for offline analysis
 
-\- Share insights with team
+ - Share insights with team
 
 
 
@@ -250,43 +250,43 @@ dashboards for market insights and decision-making.
 
 
 
-\- Make decisions on stale data (check refresh time)
+ - Make decisions on stale data (check refresh time)
 
-\- Ignore data quality warnings
+ - Ignore data quality warnings
 
-\- Share sensitive reports externally
-
-
-
-\## FAQ
+ - Share sensitive reports externally
 
 
 
-\*\*Q: How often is data updated?\*\*  
+ ## FAQ
+
+
+
+ *\*Q: How often is data updated?\*\*  
 
 A: Daily at 6:00 AM. Check "Last Refresh" timestamp in report header.
 
 
 
-\*\*Q: Why do I see different numbers than yesterday?\*\*  
+ *\*Q: Why do I see different numbers than yesterday?\*\*  
 
 A: Data is refreshed daily. Historical data may also be revised.
 
 
 
-\*\*Q: Can I create my own reports?\*\*  
+ *\*Q: Can I create my own reports?\*\*  
 
 A: Yes, if you have Power BI Pro license. Contact IT for access.
 
 
 
-\*\*Q: Who do I contact for questions?\*\*  
+ *\*Q: Who do I contact for questions?\*\*  
 
 A: Email data-analytics@noodles.com or Slack #data-help
 
 
 
-\## Support
+## Support
 
 
 
@@ -294,9 +294,9 @@ For technical issues or questions:
 
 
 
-\- Email: support@noodles.com
+- Email: support@noodles.com
 
-\- Slack: #data-help
+- Slack: #data-help
 
-\- Phone: ext. 1234
+- Phone: ext. 1234
 
